@@ -327,7 +327,7 @@
 				//Gitub links will be checked for last-updated timestamps to avoid unnecessary re-processing but will need push or scripted auto-push to keep updated.
 				"bibtex-file-url-list": [
 					// Example: "https://gist.githubusercontent.com/username/gistid/raw/filename.bib",
-					"https://github.com/mimansajaiswal/mimansajaiswal-files-for-personal-website/blob/main/zotero-28-oct-2025.bib",
+					"https://github.com/mimansajaiswal/mimansajaiswal-files-for-personal-website/blob/main/zotero-11-dec-2026.bib",
 				],
 				// The pattern for in-text citations. Supports #cite(key) for support with typst, \cite{key} for support with latex, and for support with pandoc [@key]. This will be rendered as [firstName et al, year] or [1][2] in text. Only one format is supported at a time.
 				"in-text-citation-format": "[@key]",
